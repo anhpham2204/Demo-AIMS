@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Payment</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="../../../shared/css/customer.css" />
+    <link rel="stylesheet" href="payment.css" />
+  </head>
+  <body>
+    <div class="pm-page">
+      <!-- Header -->
+      <header class="pm-header">
+        <div class="pm-header-left">
+          <button class="pm-back-btn" onclick="history.back()">
+            <span class="material-icons">arrow_back</span>
+          </button>
+          <div class="pm-header-title">Payment</div>
+        </div>
+        <div class="pm-header-right">
+          <span class="pm-user-name">Customer</span>
+          <div class="pm-avatar" style="background: var(--color-primary)">
+            <span class="material-icons" style="font-size: 20px">person</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="pm-content-centered">
+        <div class="card">
+          <div class="card-body">
+            <!-- Tab switcher -->
+            <div class="payment-tabs">
+              <button class="payment-tab active" data-tab="vietqr">
+                VietQR Payment
+              </button>
+              <button class="payment-tab" data-tab="paypal">
+                PayPal Payment
+              </button>
+            </div>
+
+            <!-- VietQR tab -->
+            <div class="payment-panel" id="panel-vietqr">
+              <h3 class="payment-panel-title">Scan QR Code to Pay</h3>
+              <div class="qr-card">
+                <div class="qr-placeholder">
+                  <span class="qr-placeholder-text">QR Code Placeholder</span>
+                </div>
+                <div class="qr-store-info">
+                  <div>AIMS STORE</div>
+                  <div>123456789</div>
+                  <div id="qr-amount">Số tiền: 0 VND</div>
+                </div>
+              </div>
+
+              <div class="pay-info-section">
+                <div class="pay-info-title">Payment Information</div>
+                <div class="pay-info-row">
+                  <span>Bank:</span>
+                  <strong>Vietcombank</strong>
+                </div>
+                <div class="pay-info-row">
+                  <span>Account Number:</span>
+                  <strong>123456789</strong>
+                </div>
+                <div class="pay-info-row">
+                  <span>Account Name:</span>
+                  <strong>AIMS Store</strong>
+                </div>
+                <div class="pay-info-row">
+                  <span>Amount to Pay:</span>
+                  <strong class="pay-amount-val" id="vqr-amount">0 VND</strong>
+                </div>
+                <div class="pay-info-row">
+                  <span>Transfer Content:</span>
+                  <strong>AIMS Order Payment</strong>
+                </div>
+              </div>
+              <p class="pay-note">
+                Please scan the QR code using your banking app to complete the
+                payment. Your order will be processed after payment
+                confirmation.
+              </p>
+              <div class="pay-actions">
+                <button
+                  class="btn btn-outline pay-back-pill"
+                  onclick="history.back()"
+                >
+                  Back
+                </button>
+              </div>
+            </div>
+
+            <!-- PayPal tab -->
+            <div class="payment-panel hidden" id="panel-paypal">
+              <h3 class="payment-panel-title">PayPal Payment</h3>
+
+              <div class="pay-amount-box">
+                <span>Amount to Pay:</span>
+                <span class="pay-amount-val" id="pp-amount">0 VND</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label"
+                  >Card Number <span class="required">*</span></label
+                >
+                <div class="card-input-wrap">
+                  <input
+                    id="pp-card"
+                    type="text"
+                    class="form-control"
+                    placeholder="1234 5678 9012 3456"
+                    maxlength="19"
+                  />
+                  <span class="material-icons card-icon">credit_card</span>
+                </div>
+                <span class="form-error" id="err-card"
+                  >Enter a valid 16-digit card number.</span
+                >
+              </div>
+              <div class="form-group">
+                <label class="form-label"
+                  >Cardholder Name <span class="required">*</span></label
+                >
+                <input
+                  id="pp-name"
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter name on card"
+                />
+                <span class="form-error" id="err-cname"
+                  >Cardholder name is required.</span
+                >
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label"
+                    >Expiry Date <span class="required">*</span></label
+                  >
+                  <input
+                    id="pp-expiry"
+                    type="text"
+                    class="form-control"
+                    placeholder="MM/YY"
+                    maxlength="5"
+                  />
+                  <span class="form-error" id="err-expiry"
+                    >Enter valid expiry (MM/YY).</span
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >CVV <span class="required">*</span></label
+                  >
+                  <input
+                    id="pp-cvv"
+                    type="password"
+                    class="form-control"
+                    placeholder="123"
+                    maxlength="4"
+                  />
+                  <span class="form-error" id="err-cvv"
+                    >Enter a valid CVV.</span
+                  >
+                </div>
+              </div>
+              <p class="pay-secure-note">
+                Your card will be processed securely through PayPal.
+              </p>
+
+              <div class="pay-actions">
+                <button
+                  class="btn btn-outline pay-back-pill"
+                  onclick="history.back()"
+                >
+                  Back
+                </button>
+                <button class="btn btn-primary pay-back-pill" id="pay-btn">
+                  Pay <span id="pay-btn-amount">0 VND</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script
+      type="module"
+      src="../../../dist/customer/pages/payment/payment.js"
+    ></script>
+  </body>
+</html>

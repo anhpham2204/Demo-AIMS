@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Product Management</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="product-management.css" />
+  </head>
+  <body>
+    <div class="pm-page">
+      <!-- Header -->
+      <header class="pm-header">
+        <div class="pm-header-left">
+          <button class="pm-back-btn" onclick="history.back()">
+            <span class="material-icons">arrow_back</span>
+          </button>
+          <div class="pm-header-title">Product Management</div>
+        </div>
+        <div class="pm-header-right">
+          <span class="pm-user-name">Product Manager</span>
+          <div class="pm-avatar">PM</div>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <main class="pm-content">
+        <!-- Title row -->
+        <div class="section-title-row">
+          <span class="section-title">Product Inventory</span>
+          <button
+            class="btn btn-primary"
+            onclick="window.location.href = '../create-product/index.html'"
+          >
+            <span class="material-icons">add</span> Create Product
+          </button>
+        </div>
+
+        <!-- Filter -->
+        <div class="filter-card">
+          <div class="filter-card-title">
+            <span class="material-icons">filter_list</span>
+            Filter by Category
+          </div>
+          <div class="filter-group" id="filter-group">
+            <button class="filter-btn active" data-filter="all">
+              All Products (0)
+            </button>
+            <button class="filter-btn" data-filter="Book">Books (0)</button>
+            <button class="filter-btn" data-filter="CD">CDs (0)</button>
+            <button class="filter-btn" data-filter="DVD">DVDs (0)</button>
+            <button class="filter-btn" data-filter="Newspaper">
+              Newspapers (0)
+            </button>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <div class="table-wrapper">
+          <table class="aims-table">
+            <thead>
+              <tr>
+                <th>Product ID</th>
+                <th>Name</th>
+                <th class="center">Category</th>
+                <th>Creator</th>
+                <th class="center">Price</th>
+                <th class="center">Stock</th>
+                <th class="center">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="product-tbody">
+              <tr>
+                <td colspan="7" class="table-loading">Loading products...</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-footer" id="table-footer">—</div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Confirm Delete Modal -->
+    <div class="modal-overlay" id="confirm-modal">
+      <div class="modal">
+        <div class="modal-header">
+          <span class="modal-title">Confirm Delete</span>
+          <button class="modal-close" id="modal-close-btn">
+            <span class="material-icons">close</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p id="confirm-message">
+            Are you sure you want to delete this product?
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline" id="confirm-cancel-btn">
+            Cancel
+          </button>
+          <button class="btn btn-danger" id="confirm-ok-btn">
+            <span class="material-icons">delete</span> Delete
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script
+      type="module"
+      src="../../../dist/product-manager/pages/product-management/product-management.js"
+    ></script>
+  </body>
+</html>

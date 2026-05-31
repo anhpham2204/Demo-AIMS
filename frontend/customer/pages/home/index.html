@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Home</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="../../../shared/css/customer.css" />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <div class="c-page">
+      <div id="navbar-root"></div>
+
+      <!-- Breadcrumb -->
+      <div class="c-breadcrumb">
+        <button
+          class="c-back-btn"
+          onclick="window.location.href = '../splash/index.html'"
+        >
+          <span class="material-icons">chevron_left</span> Back
+        </button>
+        <span class="c-breadcrumb-sep">/</span>
+        <span class="c-breadcrumb-current">Home</span>
+      </div>
+
+      <!-- Hero Banner -->
+      <div class="home-hero">
+        <div class="home-hero-inner">
+          <h1 class="home-hero-title">Welcome to AIMS</h1>
+          <p class="home-hero-sub">
+            Your trusted media store — Books, CDs, DVDs & Newspapers
+          </p>
+
+          <select class="form-control home-price-filter" id="price-filter">
+            <option value="">Price Range (VND)</option>
+            <option value="100000-200000">100,000 - 200,000</option>
+            <option value="200000-500000">200,000 - 500,000</option>
+            <option value="500000-1000000">500,000 - 1,000,000</option>
+            <option value="1000000+">Over 1,000,000</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Main -->
+      <div class="c-main-full">
+        <div class="home-layout">
+          <aside class="home-sidebar">
+            <div class="sidebar-title">Categories</div>
+
+            <ul class="sidebar-list" id="sidebar-list">
+              <li class="sidebar-item active" data-cat="all">
+                <span class="material-icons">apps</span>
+                All
+              </li>
+
+              <li class="sidebar-item" data-cat="Book">
+                <span class="material-icons">menu_book</span>
+                Books
+              </li>
+
+              <li class="sidebar-item" data-cat="CD">
+                <span class="material-icons">album</span>
+                CDs
+              </li>
+
+              <li class="sidebar-item" data-cat="DVD">
+                <span class="material-icons">movie</span>
+                DVDs
+              </li>
+
+              <li class="sidebar-item" data-cat="Newspaper">
+                <span class="material-icons">newspaper</span>
+                Newspapers
+              </li>
+            </ul>
+          </aside>
+
+          <div class="home-content">
+            <div class="product-grid" id="product-grid"></div>
+
+            <div class="pagination" id="pagination"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="../../../dist/customer/pages/home/home.js"
+    ></script>
+          <!-- Footer -->
+      <footer class="c-footer">
+        <span class="c-footer-copy">AIMS &copy; 2026</span>
+        <a class="c-footer-help" id="help-link">Help</a>
+      </footer>
+    </div>
+
+    <div id="help-root"></div>
+
+    <script
+      type="module"
+      src="../../../dist/customer/pages/home/home.js"
+    ></script>
+  </body>
+</html>

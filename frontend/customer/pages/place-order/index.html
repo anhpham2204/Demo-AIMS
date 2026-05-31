@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Place Order</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="../../../shared/css/customer.css" />
+    <link rel="stylesheet" href="place-order.css" />
+  </head>
+  <body>
+    <div class="pm-page">
+      <!-- Header -->
+      <header class="pm-header">
+        <div class="pm-header-left">
+          <button class="pm-back-btn" onclick="history.back()">
+            <span class="material-icons">arrow_back</span>
+          </button>
+          <div class="pm-header-title">Place Order</div>
+        </div>
+        <div class="pm-header-right">
+          <span class="pm-user-name">Customer</span>
+          <div class="pm-avatar" style="background: var(--color-primary)">
+            <span class="material-icons" style="font-size: 20px">person</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="pm-content-centered">
+        <div class="card">
+          <div class="card-body">
+            <div class="order-form-layout">
+              <!-- Left: Form -->
+              <div class="order-form-left">
+                <div class="form-section-title">Delivery Information</div>
+
+                <div class="form-group">
+                  <label class="form-label"
+                    >Name <span class="required">*</span></label
+                  >
+                  <input
+                    id="f-name"
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your name"
+                  />
+                  <span class="form-error" id="err-name"
+                    >Name is required.</span
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Phone Number <span class="required">*</span></label
+                  >
+                  <input
+                    id="f-phone"
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your phone number"
+                  />
+                  <span class="form-error" id="err-phone"
+                    >Enter a valid 10-digit phone number.</span
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Email Address <span class="required">*</span></label
+                  >
+                  <input
+                    id="f-email"
+                    type="email"
+                    class="form-control"
+                    placeholder="Enter your email address"
+                  />
+                  <span class="form-error" id="err-email"
+                    >Enter a valid email address.</span
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Province <span class="required">*</span></label
+                  >
+                  <input
+                    id="f-province"
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your province"
+                  />
+                  <span class="form-error" id="err-province"
+                    >Province is required.</span
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Ward <span class="required">*</span></label
+                  >
+                  <input
+                    id="f-ward"
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your ward"
+                  />
+                  <span class="form-error" id="err-ward"
+                    >Ward is required.</span
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Exact Address <span class="required">*</span></label
+                  >
+                  <input
+                    id="f-address"
+                    type="text"
+                    class="form-control"
+                    placeholder="Enter your exact address"
+                  />
+                  <span class="form-error" id="err-address"
+                    >Address is required.</span
+                  >
+                </div>
+              </div>
+
+              <!-- Right: Price summary -->
+              <div class="order-form-right">
+                <div class="form-section-title">Price</div>
+                <div class="price-row">
+                  <span>Items:</span>
+                  <span id="po-subtotal">0 VND</span>
+                </div>
+                <div class="price-row">
+                  <span>Shipping:</span>
+                  <span class="price-shipping-val">Free</span>
+                </div>
+                <div class="price-row">
+                  <span>VAT (10%):</span>
+                  <span id="po-vat">0 VND</span>
+                </div>
+                <div class="price-row price-total-row">
+                  <span class="price-total-label">SubTotal:</span>
+                  <span class="price-total-val" id="po-total">0 VND</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="form-actions" style="margin-top: var(--spacing-lg)">
+              <button class="btn btn-outline" onclick="history.back()">
+                Cancel
+              </button>
+              <button class="btn btn-primary" id="place-btn">
+                <span class="material-icons">arrow_forward</span> Place Order
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script
+      type="module"
+      src="../../../dist/customer/pages/place-order/place-order.js"
+    ></script>
+  </body>
+</html>

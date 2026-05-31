@@ -1,0 +1,60 @@
+.order-form-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: var(--spacing-2xl);
+  border-bottom: 1px solid var(--color-border-light);
+  padding-bottom: var(--spacing-lg);
+}
+.order-form-left {
+}
+.order-form-right {
+}
+
+.form-section-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-lg);
+}
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: var(--font-size-base);
+  border-bottom: 1px solid var(--color-border-light);
+}
+.price-shipping-val {
+  color: var(--color-success);
+  font-weight: 600;
+}
+.price-total-row {
+  margin-top: var(--spacing-sm);
+  padding: 14px 16px;
+  background: var(--color-primary-light);
+  border: 1.5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+}
+.price-total-label {
+  font-size: var(--font-size-md);
+  font-weight: 700;
+}
+.price-total-val {
+  color: var(--color-primary);
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  line-height: 1.2;
+  min-width: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+}

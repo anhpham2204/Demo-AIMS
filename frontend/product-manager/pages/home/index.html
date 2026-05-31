@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Product Manager</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="pm-home.css" />
+  </head>
+  <body>
+    <div class="pm-page">
+      <!-- Header -->
+      <header class="pm-header">
+        <div class="pm-header-left">
+          <div>
+            <div class="pm-header-title">AIMS - Product Manager Portal</div>
+            <div class="pm-header-subtitle">
+              Advanced Inventory Management System
+            </div>
+          </div>
+        </div>
+        <div class="pm-header-right">
+          <span class="pm-user-name">Product Manager</span>
+          <div class="pm-avatar">PM</div>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <main class="pm-content">
+        <div class="welcome-section">
+          <h2 class="welcome-title">Welcome to AIMS</h2>
+          <p class="welcome-subtitle">Select a function below to get started</p>
+        </div>
+
+        <!-- Function Cards Grid -->
+        <div class="function-grid">
+          <!-- Order Management -->
+          <div
+            class="function-card"
+            id="card-order"
+            onclick="navigate('../order-management/index.html')"
+          >
+            <div class="function-icon" style="background: #189eff">
+              <span class="material-icons">shopping_cart</span>
+            </div>
+            <div class="function-info">
+              <div class="function-title">Order Management</div>
+              <div class="function-desc">
+                View and manage customer orders, approve or reject orders
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Management -->
+          <div
+            class="function-card"
+            id="card-product"
+            onclick="navigate('../product-management/index.html')"
+          >
+            <div class="function-icon" style="background: #9b59b6">
+              <span class="material-icons">inventory_2</span>
+            </div>
+            <div class="function-info">
+              <div class="function-title">Product Management</div>
+              <div class="function-desc">
+                View and manage product inventory, update stock levels
+              </div>
+            </div>
+          </div>
+
+          <!-- Create Product -->
+          <div
+            class="function-card"
+            id="card-create"
+            onclick="navigate('../create-product/index.html')"
+          >
+            <div class="function-icon" style="background: #28a745">
+              <span class="material-icons">add_circle</span>
+            </div>
+            <div class="function-info">
+              <div class="function-title">Create Product</div>
+              <div class="function-desc">
+                Add new products to the inventory system
+              </div>
+            </div>
+          </div>
+
+          <!-- Update Product (disabled) -->
+          <div class="function-card function-card--disabled" id="card-update">
+            <div class="function-icon" style="background: #ff6b2b">
+              <span class="material-icons">edit_square</span>
+            </div>
+            <div class="function-info">
+              <div class="function-title">Update Product</div>
+              <div class="function-desc">
+                Edit existing product information and details
+              </div>
+              <div class="function-note">
+                <span class="material-icons" style="font-size: 14px">info</span>
+                Note: Select a product from Product Management to update
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Information -->
+        <div class="system-info-card card">
+          <div class="card-body">
+            <div class="system-info-title">System Information</div>
+            <div class="system-info-row">
+              <div class="system-info-item">
+                <span class="system-info-label">Version:</span>
+                <span class="system-info-value">AIMS v3.1.1</span>
+              </div>
+              <div class="system-info-item">
+                <span class="system-info-label">Last Updated:</span>
+                <span class="system-info-value" id="last-updated"
+                  >20/04/2026</span
+                >
+              </div>
+              <div class="system-info-item">
+                <span class="system-info-label">User Role:</span>
+                <span class="system-info-value">Product Manager</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script
+      type="module"
+      src="../../../dist/product-manager/pages/home/pm-home.js"
+    ></script>
+  </body>
+</html>

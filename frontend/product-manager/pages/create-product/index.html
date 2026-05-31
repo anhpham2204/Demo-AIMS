@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIMS — Create Product</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+  <link rel="stylesheet" href="../../../shared/css/variables.css" />
+  <link rel="stylesheet" href="../../../shared/css/components.css" />
+  <link rel="stylesheet" href="create-product.css" />
+</head>
+<body>
+  <div class="pm-page">
+    <!-- Header -->
+    <header class="pm-header">
+      <div class="pm-header-left">
+        <button class="pm-back-btn" onclick="history.back()">
+          <span class="material-icons">arrow_back</span>
+        </button>
+        <div class="pm-header-title">Create New Product</div>
+      </div>
+      <div class="pm-header-right">
+        <span class="pm-user-name">Product Manager</span>
+        <div class="pm-avatar">PM</div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main class="pm-content-centered">
+      <div class="card">
+        <div class="card-body">
+          <div class="form-section-title">Product Information</div>
+
+          <!-- Product Name -->
+          <div class="form-group">
+            <label class="form-label">Product Name <span class="required">*</span></label>
+            <input type="text" id="field-name" class="form-control" placeholder="Enter product name" />
+            <span class="form-error" id="err-name">Product name is required.</span>
+          </div>
+
+          <!-- Category -->
+          <div class="form-group">
+            <label class="form-label">Category <span class="required">*</span></label>
+            <select id="field-category" class="form-control">
+              <option value="Book">Book</option>
+              <option value="CD">CD</option>
+              <option value="DVD">DVD</option>
+              <option value="Newspaper">Newspaper</option>
+            </select>
+          </div>
+
+          <!-- Author (dynamic label) -->
+          <div class="form-group">
+            <label class="form-label" id="creator-label">Author <span class="required">*</span></label>
+            <input type="text" id="field-creator" class="form-control" placeholder="Enter author" />
+            <span class="form-error" id="err-creator">This field is required.</span>
+          </div>
+
+          <!-- Price + Stock -->
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Price (VND) <span class="required">*</span></label>
+              <input type="number" id="field-price" class="form-control" placeholder="0" min="0" value="0" />
+              <span class="form-error" id="err-price">Price must be greater than 0.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Stock Quantity <span class="required">*</span></label>
+              <input type="number" id="field-stock" class="form-control" placeholder="0" min="0" value="0" />
+              <span class="form-error" id="err-stock">Stock must be 0 or greater.</span>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <div class="form-group">
+            <label class="form-label">Description</label>
+            <textarea id="field-desc" class="form-control" placeholder="Enter product description"></textarea>
+          </div>
+
+          <!-- Actions -->
+          <div class="form-actions">
+            <button class="btn btn-outline" onclick="history.back()">Cancel</button>
+            <button class="btn btn-primary" id="create-btn">
+              <span class="material-icons">add_circle</span> Create
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script type="module" src="../../../dist/product-manager/pages/create-product/create-product.js"></script>
+</body>
+</html>

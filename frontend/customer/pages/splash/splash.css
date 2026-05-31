@@ -1,0 +1,154 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+.splash-page {
+  position: relative;
+  min-height: 100vh;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Decorative circles */
+.splash-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.1);
+}
+.splash-circle--tl {
+  width: 280px;
+  height: 280px;
+  top: -80px;
+  left: -60px;
+}
+.splash-circle--tr {
+  width: 320px;
+  height: 320px;
+  top: -100px;
+  right: -80px;
+}
+.splash-circle--bl {
+  width: 200px;
+  height: 200px;
+  bottom: -60px;
+  left: -40px;
+}
+
+/* Border decorations */
+.splash-border-left,
+.splash-border-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: rgba(255, 255, 255, 0.4);
+}
+.splash-border-left {
+  left: 0;
+}
+.splash-border-right {
+  right: 0;
+}
+.splash-border-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--color-accent);
+}
+
+/* Center */
+.splash-center {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  z-index: 1;
+}
+
+/* Logo card */
+.splash-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  border-radius: var(--radius-xl);
+  padding: 32px 48px;
+  text-align: center;
+  margin-bottom: var(--spacing-sm);
+}
+.splash-logo {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.logo-ai {
+  color: #ffffff;
+}
+.logo-ms {
+  color: var(--color-accent);
+}
+.splash-tagline {
+  margin: 0;
+  font-size: var(--font-size-base);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Loading */
+.splash-loading-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--font-size-sm);
+  margin: 0;
+}
+
+.splash-spinner {
+  color: var(--color-accent);
+  font-size: 28px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Progress bar */
+.splash-progress-track {
+  width: 180px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin-top: var(--spacing-xs);
+}
+.splash-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+  transition: width 0.1s linear;
+}
+
+/* Footer */
+.splash-version,
+.splash-copyright {
+  position: absolute;
+  bottom: 16px;
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.55);
+}
+.splash-version {
+  left: 20px;
+}
+.splash-copyright {
+  right: 20px;
+}

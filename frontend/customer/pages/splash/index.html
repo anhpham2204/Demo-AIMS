@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Loading</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="splash.css" />
+  </head>
+  <body>
+    <div class="splash-page">
+      <!-- Decorative circles -->
+      <div class="splash-circle splash-circle--tl"></div>
+      <div class="splash-circle splash-circle--tr"></div>
+      <div class="splash-circle splash-circle--bl"></div>
+
+      <!-- Border decorations -->
+      <div class="splash-border-left"></div>
+      <div class="splash-border-right"></div>
+      <div class="splash-border-bottom"></div>
+
+      <!-- Center content -->
+      <div class="splash-center">
+        <!-- Logo card -->
+        <div class="splash-card">
+          <div class="splash-logo">
+            <span class="logo-ai">AI</span><span class="logo-ms">MS</span>
+          </div>
+          <p class="splash-tagline">Advanced Information Management System</p>
+        </div>
+
+        <!-- Loading -->
+        <p class="splash-loading-text">Loading, please wait...</p>
+        <span class="material-icons splash-spinner">sync</span>
+        <div class="splash-progress-track">
+          <div class="splash-progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <span class="splash-version">v1.0.0</span>
+      <span class="splash-copyright"
+        >&copy; 2024 AIMS. All rights reserved.</span
+      >
+    </div>
+
+    <script
+      type="module"
+      src="../../../dist/customer/pages/splash/splash.js"
+    ></script>
+  </body>
+</html>

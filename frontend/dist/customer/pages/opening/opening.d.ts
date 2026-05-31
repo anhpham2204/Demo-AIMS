@@ -1,0 +1,1 @@
+//# sourceMappingURL=opening.d.ts.map

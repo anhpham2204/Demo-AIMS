@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Product Detail</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="../../../shared/css/customer.css" />
+    <link rel="stylesheet" href="product-detail.css" />
+  </head>
+  <body>
+    <div class="c-page">
+      <div id="navbar-root"></div>
+
+      <div class="breadcrumb-strip">
+        <div class="c-breadcrumb">
+          <button
+            class="c-back-btn"
+            onclick="window.location.href = '../home/index.html'"
+          >
+            <span class="material-icons">chevron_left</span> Back to Products
+          </button>
+          <span class="c-breadcrumb-sep">/</span>
+          <a class="c-breadcrumb-link" href="../home/index.html">Home</a>
+          <span class="c-breadcrumb-sep">/</span>
+          <a class="c-breadcrumb-link" id="bc-category" href="#">Books</a>
+          <span class="c-breadcrumb-sep">/</span>
+          <span class="c-breadcrumb-current" id="bc-product">Loading...</span>
+        </div>
+      </div>
+
+      <div class="content-strip">
+        <div class="detail-layout" id="detail-layout">
+          <div class="detail-loading">Loading product...</div>
+        </div>
+      </div>
+
+      <div class="detail-action-bar" id="action-bar" style="display: none">
+        <button class="btn btn-primary detail-cart-btn" id="add-cart-btn">
+          <span class="material-icons">shopping_cart</span> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Added to Cart Popup -->
+    <div class="modal-overlay" id="added-modal">
+      <div class="modal added-modal">
+        <div
+          class="modal-header"
+          style="
+            background: var(--color-primary);
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+          "
+        >
+          <span class="modal-title" style="color: white">Item Added</span>
+          <button class="modal-close" id="added-close" style="color: white">
+            <span class="material-icons">close</span>
+          </button>
+        </div>
+        <div
+          class="modal-body"
+          style="text-align: center; padding: 28px 24px 16px"
+        >
+          <div class="added-icon-ring">
+            <div class="added-icon-circle">
+              <span class="material-icons">check</span>
+            </div>
+          </div>
+          <div class="added-title">Added to Cart!</div>
+          <p class="added-subtitle">
+            The product has been successfully added to your shopping cart.
+          </p>
+          <div class="added-product-row" id="added-product-row"></div>
+        </div>
+        <div class="modal-footer" style="justify-content: center; gap: 12px">
+          <button class="btn btn-outline" id="continue-btn">
+            Continue Shopping
+          </button>
+          <button
+            class="btn btn-primary"
+            onclick="window.location.href = '../cart/index.html'"
+          >
+            <span class="material-icons">shopping_cart</span> View Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="../../../dist/customer/pages/product-detail/product-detail.js"
+    ></script>
+  </body>
+</html>

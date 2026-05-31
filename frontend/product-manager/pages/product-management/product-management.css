@@ -1,0 +1,10 @@
+.table-loading {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 32px !important;
+}
+.action-btns {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}

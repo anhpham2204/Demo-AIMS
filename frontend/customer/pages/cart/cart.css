@@ -1,0 +1,198 @@
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: var(--spacing-xl);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--spacing-xl);
+}
+.cart-left {
+}
+.cart-right {
+}
+
+/* Summary */
+.order-summary-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+}
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: var(--font-size-base);
+  border-bottom: 1px solid var(--color-border-light);
+}
+.summary-free {
+  color: var(--color-success);
+  font-weight: 600;
+}
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: var(--spacing-sm);
+  padding: 14px 16px;
+  background: var(--color-primary-light);
+  border: 1.5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: var(--font-size-md);
+}
+.summary-total-val {
+  color: var(--color-primary);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+  min-width: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Product icon in table */
+.cart-product-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.cart-product-icon .material-icons {
+  font-size: 22px;
+}
+.icon-book {
+  background: var(--color-primary-light);
+}
+.icon-book .material-icons {
+  color: var(--color-primary);
+}
+.icon-cd {
+  background: var(--color-success-light);
+}
+.icon-cd .material-icons {
+  color: var(--color-success);
+}
+.icon-dvd {
+  background: var(--color-warning-light);
+}
+.icon-dvd .material-icons {
+  color: var(--color-warning);
+}
+.icon-newspaper {
+  background: #e0f7fa;
+}
+.icon-newspaper .material-icons {
+  color: var(--color-badge-newspaper);
+}
+
+.cart-total-cell {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+.cart-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-danger);
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  margin-left: 8px;
+  transition: opacity var(--transition-fast);
+}
+.cart-delete-btn:hover {
+  opacity: 0.7;
+}
+.cart-delete-btn .material-icons {
+  font-size: 18px;
+}
+
+/* Qty controls in table */
+.cart-qty-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 112px;
+}
+.cart-qty {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: center;
+}
+.cart-qty-btn {
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: white;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cart-qty-btn:hover {
+  border-color: var(--color-primary);
+}
+.cart-qty-btn:active {
+  transform: translateY(1px);
+}
+.cart-qty-input {
+  width: 40px;
+  height: 28px;
+  text-align: center;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+  outline: none;
+}
+.cart-qty-input:focus {
+  border-color: var(--color-primary);
+}
+.cart-qty-error {
+  max-width: 156px;
+  margin-top: 6px;
+  color: var(--color-danger);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+
+/* Action bar */
+.cart-action-bar {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  border-top: 1px solid var(--color-border-light);
+  padding: 14px var(--spacing-xl);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.06);
+}
+.cart-clear-btn {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+.cart-clear-btn:hover {
+  background: var(--color-danger-light);
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 64px;
+  color: var(--color-text-muted);
+}
+.cart-empty .material-icons {
+  font-size: 64px;
+  display: block;
+  margin-bottom: var(--spacing-md);
+  opacity: 0.3;
+}

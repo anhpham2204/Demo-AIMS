@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIMS — Order Detail</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="../../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../../shared/css/components.css" />
+    <link rel="stylesheet" href="order-detail.css" />
+  </head>
+  <body>
+    <div class="pm-page">
+      <!-- Header -->
+      <header class="pm-header">
+        <div class="pm-header-left">
+          <button class="pm-back-btn" onclick="history.back()">
+            <span class="material-icons">arrow_back</span>
+          </button>
+          <div>
+            <div class="pm-header-title">Order Detail</div>
+            <div class="pm-header-subtitle" id="header-order-id">
+              Loading...
+            </div>
+          </div>
+        </div>
+        <div class="pm-header-right">
+          <span class="pm-user-name">Product Manager</span>
+          <div class="pm-avatar">PM</div>
+        </div>
+      </header>
+
+      <main class="pm-content" id="main-content">
+        <div class="od-loading">Loading order...</div>
+      </main>
+    </div>
+
+    <!-- Confirm Modal (Approve / Reject) -->
+    <div class="modal-overlay" id="confirm-modal">
+      <div class="modal">
+        <div class="modal-header">
+          <span class="modal-title" id="confirm-title">Confirm Action</span>
+          <button class="modal-close" id="modal-close-btn">
+            <span class="material-icons">close</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p id="confirm-message">Are you sure?</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline" id="confirm-cancel-btn">
+            Cancel
+          </button>
+          <button class="btn" id="confirm-ok-btn">Confirm</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script
+      type="module"
+      src="../../../dist/product-manager/pages/order-detail/order-detail.js"
+    ></script>
+  </body>
+</html>

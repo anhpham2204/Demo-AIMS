@@ -1,0 +1,27 @@
+# AIMS frontend requirements
+
+Project runtime:
+- Node.js 18+ recommended
+- npm 9+ recommended
+- Modern browser with ES module support: Chrome, Edge, Firefox, or Safari
+
+Install command:
+- npm install
+
+Development dependencies from package.json:
+- @jest/globals ^30.4.1
+- @types/jest ^30.0.0
+- babel-jest ^30.4.1
+- jest ^30.4.2
+- ts-jest ^29.4.10
+- typescript ^6.0.3
+
+Useful commands:
+- npm run build
+- npm run watch
+- npm test
+
+Notes:
+- This is a Node/TypeScript frontend project, not a Python project.
+- Use package-lock.json with npm install to install the exact dependency tree.
+- Do not commit node_modules. Teammates should generate it locally with npm install.
